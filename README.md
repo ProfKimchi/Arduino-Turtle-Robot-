@@ -11,5 +11,5 @@ software debouncing, 3D modelling, and single-layer PCB design.
 - LED light indicating states (Error, Performing Task, Ready to take tasks).
 - PCB traces never cut through ground plane to minimise noise.
 
-<img width="4220" height="3556" alt="1000002180" src="https://github.com/user-attachments/assets/54b109a8-7af7-4cc8-afc9-df4122a7a3ff" />
+<img width="500" height="500" alt="1000002180" src="https://github.com/user-attachments/assets/54b109a8-7af7-4cc8-afc9-df4122a7a3ff" />
 
