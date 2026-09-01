@@ -10,3 +10,5 @@ software debouncing, 3D modelling, and single-layer PCB design.
 - Chassis features a pen holder which allows the robot to draw shapes.
 - LED light indicating states (Error, Performing Task, Ready to take tasks).
 - PCB traces never cut through ground plane to minimise noise.
+
+![Uploading 1000002180.jpg…]()
